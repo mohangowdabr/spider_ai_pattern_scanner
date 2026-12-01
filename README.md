@@ -114,7 +114,6 @@ This project is licensed under the MIT License.
 ## Author
 
 **Mohan Gowda B R**
+the license is based on open source 
 
-Engineering Student | Developer | AI Enthusiast
 
-GitHub: https://github.com/mohangowdabr
